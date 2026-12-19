@@ -128,7 +128,8 @@ function tweaks(data){
 function catalog(data,key){
  return (key==='ipa'?data.apps:data.libraries).filter(x=>x.name&&/^https:\/\/(github\.com|dl\.strem\.io)\//i.test(x.downloadURL)).map(x=>({
  name:x.name,version:x.version,url:x.downloadURL,ext:key==='ipa'?'.ipa':'.dylib',file:x.fileName,
- info:key==='ipa'?['Requires a compatible iOS signing method.','يتطلب وسيلة توقيع متوافقة مع iOS.']:[x.fileName,x.fileName],
+ info:key==='ipa'?['Requires a compatible iOS signing method.','يتطلب وسيلة توقيع متوافقة مع iOS.']:[x.compatibility||x.fileName,x.compatibilityArabic||x.compatibility||x.fileName],
+ sourceCode:key==='dylibs'&&x.fileName==='XRBx9_v1.0.13.dylib'?'/dylibs/XRBx9_v1.0.13-source.zip':null,
  more:key==='ipa'?'/ipa-source/':null
  }))
 }
@@ -154,8 +155,9 @@ function card(key,item){
  const a=element(actions,'a',item.ext?t('Download ','تحميل ')+item.ext:t('Open tool','فتح الأداة'),'btn')
  a.href=item.url
  a.setAttribute('aria-label',a.textContent+' '+item.name)
- if(item.ext==='.deb')a.download=''
+ if(item.ext==='.deb'||item.ext==='.dylib')a.download=''
  if(key==='tweaks'&&item.more)element(actions,'a','GitHub').href=root+'DuoBar'
+ if(item.sourceCode)element(actions,'a',t('Source code','الكود المصدري')).href=item.sourceCode
  if(item.more)element(actions,'a',key==='ipa'?t('IPA source','مصدر IPA'):key==='tweaks'?t('Release notes','سجل الإصدارات'):t('GitHub project','المشروع')).href=item.more
 }
 const pending=new Set(['tweaks','ipa','dylibs']),failed=new Set()
@@ -172,7 +174,7 @@ function render(){
  }
  const shown=Object.keys(groups).filter(k=>selected==='all'||selected===k)
  for(const k of shown)for(const item of groups[k]){
-  if([item.name,item.version,item.file,...categories[k]].join(' ').toLowerCase().includes(query))card(k,item)
+  if([item.name,item.version,item.file,...(item.info||[]),...categories[k]].join(' ').toLowerCase().includes(query))card(k,item)
  }
  const errors=shown.filter(k=>failed.has(k)).map(k=>t(...categories[k]))
  $('#notice').textContent=errors.length?t('Could not refresh ','تعذّر تحديث ')+errors.join(', '):shown.some(k=>pending.has(k))?t('Loading library…','جارٍ التحميل…'):$('.grid').children.length?'':t('No matches. Try another search.','لا توجد نتائج. جرّب بحثًا آخر.')
