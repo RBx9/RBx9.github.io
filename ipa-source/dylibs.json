@@ -1,50 +1,41 @@
 {
-  "libraries" : [
+  "libraries": [
     {
-      "compatibility" : "",
-      "description" : "Lines 1.6",
-      "downloadURL" : "https:\/\/github.com\/RBx9\/RBx9.github.io\/releases\/download\/rbx9-dylib-1793895654-E66AC0F2\/RBx9-v16.dylib",
-      "fileName" : "RBx9-v16.dylib",
-      "id" : "rbx9",
-      "name" : "RBx9 For Lines",
-      "sha256" : "fc5435f5a4cad650e4f6f627f5f36ac699b02adb0acc678223f610cd02f1f178",
-      "size" : 789507,
-      "version" : "1.6"
+      "compatibility": "Lines 4.6 (build 3) \u00b7 arm64",
+      "description": "Combined build. Use this instead of the two older Lines libraries.",
+      "downloadURL": "https://github.com/RBx9/RBx9.github.io/raw/refs/heads/main/dylibs/RBx9-46-v3.5.dylib",
+      "fileName": "RBx9-46-v3.5.dylib",
+      "id": "rbx9",
+      "name": "RBx9 for Lines",
+      "sha256": "6b74b1456f97d43eb9b7727773100272b8cda6ee233329fead96cd6c04d10bf7",
+      "size": 684336,
+      "version": "3.5",
+      "compatibilityArabic": "\u062a\u0637\u0628\u064a\u0642 Lines \u0625\u0635\u062f\u0627\u0631 4.6 (\u0628\u0646\u0627\u0621 3) \u00b7 arm64"
     },
     {
-      "compatibility" : "",
-      "description" : "New release",
-      "downloadURL" : "https:\/\/github.com\/RBx9\/RBx9.github.io\/releases\/download\/rbx9-dylib-1794075240-9BDA6898\/RBx9Tok_v2.8.dylib",
-      "fileName" : "RBx9Tok_v2.8.dylib",
-      "id" : "rbx9tok_v2.8",
-      "name" : "RBx9Tok_v2.8",
-      "sha256" : "76aad0a587fe9373438876509f1ac49d1e3632dda0ca257097ab82fe4b265345",
-      "size" : 532160,
-      "version" : "2.8"
+      "compatibility": "Targets TikTok 47.5.0 \u00b7 arm64",
+      "description": "TikTok launch fix. Public 2.9 release of the 2.8.1 LaunchFix build.",
+      "downloadURL": "https://github.com/RBx9/RBx9.github.io/raw/refs/heads/main/dylibs/RBx9Tok_v2.9.dylib",
+      "fileName": "RBx9Tok_v2.9.dylib",
+      "id": "rbx9tok_v2.9",
+      "name": "RBx9Tok",
+      "sha256": "fb24da2b1690d2b1369fd596a9ea164ed16e32dfafb1174136cdb8d4109a3fdb",
+      "size": 530976,
+      "version": "2.9",
+      "compatibilityArabic": "\u064a\u0633\u062a\u0647\u062f\u0641 TikTok \u0625\u0635\u062f\u0627\u0631 47.5.0 \u00b7 arm64"
     },
     {
-      "compatibility" : "",
-      "description" : "1.0",
-      "downloadURL" : "https:\/\/github.com\/RBx9\/RBx9.github.io\/releases\/download\/rbx9-dylib-1794325596-48496EFA\/Stable-LinesExtractor2.dylib",
-      "fileName" : "Stable-LinesExtractor2.dylib",
-      "id" : "stable-linesextractor2",
-      "name" : "Stable LinesExtractor2",
-      "sha256" : "bb44bd5f0c8f7741fadc6866a29f259f6b48c590b49dae5767b492561b9064f5",
-      "size" : 188723,
-      "version" : "1.0"
-    },
-    {
-      "compatibility" : "",
-      "description" : "1.0.12",
-      "downloadURL" : "https:\/\/github.com\/RBx9\/RBx9.github.io\/releases\/download\/rbx9-dylib-1794081610-5E9678C6\/XRBx9_v1.0.12.dylib",
-      "fileName" : "XRBx9_v1.0.12.dylib",
-      "id" : "xrbx9_v1.0.12",
-      "name" : "XRBx9_v1.0.12",
-      "sha256" : "eea84b7a460ba132b90e89bbfaf7b9a4732a95f62d31bf1d2aa3d9b4804d47df",
-      "size" : 10258040,
-      "version" : "1.0.12"
+      "compatibility": "",
+      "description": "1.0.12",
+      "downloadURL": "https://github.com/RBx9/RBx9.github.io/releases/download/rbx9-dylib-1794081610-5E9678C6/XRBx9_v1.0.12.dylib",
+      "fileName": "XRBx9_v1.0.12.dylib",
+      "id": "xrbx9_v1.0.12",
+      "name": "XRBx9_v1.0.12",
+      "sha256": "eea84b7a460ba132b90e89bbfaf7b9a4732a95f62d31bf1d2aa3d9b4804d47df",
+      "size": 10258040,
+      "version": "1.0.12"
     }
   ],
-  "schemaVersion" : 1,
-  "updatedAt" : "2026-11-10T15:46:49Z"
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T04:41:49Z"
 }
