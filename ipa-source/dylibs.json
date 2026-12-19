@@ -13,7 +13,7 @@
       "compatibilityArabic": "\u062a\u0637\u0628\u064a\u0642 Lines \u0625\u0635\u062f\u0627\u0631 4.6 (\u0628\u0646\u0627\u0621 3) \u00b7 arm64"
     },
     {
-      "compatibility": "Targets TikTok 47.5.0 \u00b7 arm64",
+      "compatibility": "Targets TikTok 48.2.0 \u00b7 arm64",
       "description": "TikTok launch fix. Public 2.9 release of the 2.8.1 LaunchFix build.",
       "downloadURL": "https://github.com/RBx9/RBx9.github.io/raw/refs/heads/main/dylibs/RBx9Tok_v2.9.dylib",
       "fileName": "RBx9Tok_v2.9.dylib",
@@ -22,7 +22,7 @@
       "sha256": "fb24da2b1690d2b1369fd596a9ea164ed16e32dfafb1174136cdb8d4109a3fdb",
       "size": 530976,
       "version": "2.9",
-      "compatibilityArabic": "\u064a\u0633\u062a\u0647\u062f\u0641 TikTok \u0625\u0635\u062f\u0627\u0631 47.5.0 \u00b7 arm64"
+      "compatibilityArabic": "\u064a\u0633\u062a\u0647\u062f\u0641 TikTok \u0625\u0635\u062f\u0627\u0631 48.2.0 \u00b7 arm64"
     },
     {
       "compatibility": "",
@@ -37,5 +37,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T04:41:49Z"
+  "updatedAt": "2026-12-19T04:46:18Z"
 }
